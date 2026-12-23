@@ -34,7 +34,7 @@ Aqui ficam meus projetos, estudos e experimentos. Se algo chamar sua atenção, 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,angular,tailwind,bootstrap,python,php,java,git,github&perline=13" alt="Tecnologias que uso"/>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind,bootstrap,python,php,java,spring,postgres,docker,git,github&perline=9" alt="Tecnologias que uso"/>
 
 </div>
 
