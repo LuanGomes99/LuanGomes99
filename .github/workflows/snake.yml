@@ -1,4 +1,4 @@
-name: Gerar cobrinha das contribuições
+name: Gerar cobrinha e números do perfil
 
 on:
   schedule:
@@ -16,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Baixar o repositório
+        uses: actions/checkout@v4
+
       - name: Gerar o SVG da cobrinha
         uses: Platane/snk/svg-only@v3
         with:
@@ -23,6 +26,12 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Gerar o cartão de números do ano
+        run: node .github/scripts/numeros.mjs
+        env:
+          GITHUB_USER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publicar na branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0
