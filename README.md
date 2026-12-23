@@ -6,7 +6,7 @@
 
 <a href="https://www.linkedin.com/in/luangomes99/"><img src="https://img.shields.io/badge/LinkedIn-luangomes99-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://www.instagram.com/TheLuanGomes/"><img src="https://img.shields.io/badge/Instagram-TheLuanGomes-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="mailto:99luangomes@gmail.com"><img src="https://img.shields.io/badge/E--mail-99luangomes@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"/></a>
+<a href="mailto:99luangomessilva@gmail.com"><img src="https://img.shields.io/badge/E--mail-99luangomessilva@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"/></a>
 <img src="https://img.shields.io/badge/São_Paulo-Brazil-3fb950?style=flat-square" alt="São Paulo, Brazil"/>
 
 </div>
