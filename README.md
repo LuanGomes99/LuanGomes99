@@ -83,7 +83,7 @@ Aqui você encontra meus projetos, estudos e experimentos. Fique à vontade para
 <div align="center">
 
 <img height="165" src="https://raw.githubusercontent.com/LuanGomes99/LuanGomes99/output/numeros.svg" alt="Meus números no GitHub neste ano"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuanGomes99&layout=compact&theme=github_dark&hide_border=true&border_radius=12" alt="Linguagens mais usadas"/>
+<img height="165" src="https://raw.githubusercontent.com/LuanGomes99/LuanGomes99/output/linguagens.svg" alt="Linguagens mais usadas"/>
 
 </div>
 

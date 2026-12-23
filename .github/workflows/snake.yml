@@ -33,6 +33,11 @@ jobs:
           GITHUB_USER: ${{ github.repository_owner }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Gerar o cartão de linguagens
+        run: node .github/scripts/linguagens.mjs
+        env:
+          LINGUAGENS_TOKEN: ${{ secrets.LINGUAGENS_TOKEN }}
+
       - name: Publicar na branch output
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:

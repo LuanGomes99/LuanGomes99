@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="165" viewBox="0 0 380 165" role="img" aria-label="Linguagens mais usadas: TypeScript 73,6%, JavaScript 10,4%, Rust 5,6%, CSS 3,9%, Svelte 2,6%, HTML 1,9%">
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; font-size: 13px; fill: #c9d1d9; }
+    .titulo { font-size: 18px; font-weight: 600; fill: #58a6ff; }
+  </style>
+  <clipPath id="barra"><rect x="25" y="52" width="330" height="8" rx="4"/></clipPath>
+  <rect width="380" height="165" rx="12" fill="#0d1117"/>
+  <text class="titulo" x="25" y="35">Linguagens mais usadas</text>
+  <g clip-path="url(#barra)">
+    <rect x="25" y="52" width="330" height="8" fill="#30363d"/>
+    <rect x="25.00" y="52" width="242.74" height="8" fill="#3178c6"/>
+    <rect x="267.74" y="52" width="34.46" height="8" fill="#f1e05a"/>
+    <rect x="302.20" y="52" width="18.60" height="8" fill="#dea584"/>
+    <rect x="320.80" y="52" width="12.84" height="8" fill="#663399"/>
+    <rect x="333.64" y="52" width="8.73" height="8" fill="#ff3e00"/>
+    <rect x="342.37" y="52" width="6.12" height="8" fill="#e34c26"/>
+  </g>
+  <circle cx="30" cy="83" r="5" fill="#3178c6"/><text x="42" y="87">TypeScript 73,6%</text>
+  <circle cx="30" cy="108" r="5" fill="#f1e05a"/><text x="42" y="112">JavaScript 10,4%</text>
+  <circle cx="30" cy="133" r="5" fill="#dea584"/><text x="42" y="137">Rust 5,6%</text>
+  <circle cx="205" cy="83" r="5" fill="#663399"/><text x="217" y="87">CSS 3,9%</text>
+  <circle cx="205" cy="108" r="5" fill="#ff3e00"/><text x="217" y="112">Svelte 2,6%</text>
+  <circle cx="205" cy="133" r="5" fill="#e34c26"/><text x="217" y="137">HTML 1,9%</text>
+</svg>
