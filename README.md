@@ -15,16 +15,18 @@
 
 ## 👋 Olá, eu sou o Luan
 
-Técnico em Desenvolvimento de Sistemas que gosta de transformar ideia em coisa funcionando. Construo para **web** e **mobile**, sempre de olho em código limpo, interface agradável e aprendizado contínuo.
+Curso **bacharelado em Engenharia de Software** e já sou formado como **técnico em Desenvolvimento de Sistemas**. Desenvolvo para **web** e **mobile**, da interface ao banco de dados.
 
-Aqui você encontra meus projetos, estudos e experimentos. Fique à vontade para explorar, abrir uma issue ou só dar uma estrela ⭐
+Hoje trabalho principalmente com **TypeScript**, **React** e **Next.js**. Aprendo construindo produtos de verdade, como o [Linha de Chegada](https://linhadechegada.app), que reúne corridas de rua de todo o Brasil, e a [Lumes](https://luangomes.com.br), meu estúdio de sites, sistemas e automação com IA.
+
+Aqui ficam meus projetos, estudos e experimentos. Se algo chamar sua atenção, abra uma issue, mande um e-mail ou deixe uma estrela ⭐
 
 <br/>
 
 ## 🎓 Formação
 
-- **Engenharia de Software**
-- **Técnico em Desenvolvimento de Sistemas**
+- **Bacharelado em Engenharia de Software** (cursando)
+- **Técnico em Desenvolvimento de Sistemas** (concluído)
 
 <br/>
 
