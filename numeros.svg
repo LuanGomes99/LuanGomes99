@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="165" viewBox="0 0 380 165" role="img" aria-label="Números de 2026: Contribuições 806, Dias ativos 50 dias, Maior sequência 17 dias, Recorde em um dia 73">
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', sans-serif; font-size: 14px; fill: #c9d1d9; }
+    .titulo { font-size: 18px; font-weight: 600; fill: #58a6ff; }
+    .valor { font-weight: 700; text-anchor: end; }
+  </style>
+  <rect width="380" height="165" rx="12" fill="#0d1117"/>
+  <text class="titulo" x="25" y="35">Meus números em 2026</text>
+  <text x="25" y="67">Contribuições</text><text class="valor" x="355" y="67">806</text>
+  <text x="25" y="92">Dias ativos</text><text class="valor" x="355" y="92">50 dias</text>
+  <text x="25" y="117">Maior sequência</text><text class="valor" x="355" y="117">17 dias</text>
+  <text x="25" y="142">Recorde em um dia</text><text class="valor" x="355" y="142">73</text>
+</svg>
